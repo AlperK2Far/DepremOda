@@ -1,0 +1,24 @@
+Ses dosyalarının kaynakları — hepsi CC0 (kamu malı), atıf zorunlu değildir.
+Dosyalar ffmpeg ile kesilip mono mp3'e dönüştürülmüş, filtrelenmiş ve ses seviyeleri dengelenmiştir.
+
+quake_rumble.mp3
+  "Rumbling Sound Effects" — bretbernhoft
+  https://opengameart.org/content/rumbling-sound-effects
+  rumbling25.wav, 30.–65. saniye; 55 Hz altı kesildi (gereksiz bas), 7 kHz üstü yumuşatıldı.
+
+crash_1..3.mp3, creak_1..2.mp3, ui_anchor.mp3
+  "100 CC0 metal and wood SFX"
+  https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+  crash_1 = wood_slam_02 + wood_falling_04 (90 ms gecikmeli, yarı seviye)
+  crash_2 = wood_slam_03 + wood_falling_01 (110 ms gecikmeli, yarı seviye)
+  crash_3 = wood_slam_04 + wood_falling_05 (80 ms gecikmeli, yarı seviye)
+  creak_1 = wood_squeak_01, creak_2 = wood_squeak_02, ui_anchor = wood_hit_02
+
+glass_item.mp3
+  "75 CC0 breaking / falling / hit sfx" — rubberduck
+  https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+  bfh1_glass_breaking_06
+
+glass_window.mp3
+  "glass break" — Till Behrend
+  https://opengameart.org/content/glass-break

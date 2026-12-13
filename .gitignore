@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.claude/
+# Sunum dosyaları (siteye gerek yok)
+*.pptx
+sunum_medya/
